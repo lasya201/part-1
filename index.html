@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            My portfolio
+        </title>
+
+        <style>
+            body {
+                background: linear-gradient( to bottom right, #6B3F69, #8D5F8C, #A376A2, #DDC3C3);
+                min-height: 100vh;
+                margin: 0;
+                font-family: cursive;
+            }
+
+            .nav-parent {
+                display: flex;
+                justify-content: center;
+            }
+
+            .nav-main {
+                width: 1300px;
+                height: 80px;
+                color: white;
+                border: 2px solid white;
+                border-radius: 40px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                background-color: rgb(255, 255, 255, 0.2);
+            }
+            .nav-links {
+                margin-right: 100px;
+                display: flex;
+                gap: 50px;
+            }
+            .link {
+                text-decoration: none;
+                color: white;
+            }
+            .banner {
+                color: white;
+                margin: 40px;
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                text-align: left;
+                padding-left: 80px;
+                gap: 40px;
+                align-items: center;
+                justify-content: flex-start;
+                display: flex;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="nav-parent">
+            <nav class="nav-main">
+                <h2 style="margin-left: 100px;">My Portfolio</h2>
+                <div class="nav-links">
+                    <a class="link" href="">Home</a>
+                    <a class="link" href="">About</a>
+                    <a class="link" href="">Project</a>
+                </div>
+                 </nav>
+        </div>
+
+        <div class="banner">
+            <img src="code.avif" alt="portfolio photo" style="width:480px; height:480px; object-fit:cover; border-radius:20px; margin: 40px 0;">
+            <div>
+                <h1 style="max-width: 300px; font-size: 50px;">Hello I'm Lasya</h1>
+                <h1 style="margin-top: 20px; font-size: 20px; color: #D6A99D; max-width: 700px;">Web Developer</h1>
+                <p style="margin-top: 20px; font-size: 20px; color: #DDC3C3; max-width: 700px;">
+                    Discover creative web solutions and modern designs that make your online presence stand out. Explore my portfolio to see unique projects and innovative ideas!
+                </p>
+            </div>
+        </div>
+    </body>
+</html>
